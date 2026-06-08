@@ -9,6 +9,8 @@
 
 // public class MongoUserRepository implements UserRepository {
 
+       //   Here we can implement the actual MongoDB Storage logic 
+
 //     private List<User> users = new ArrayList<>();
 
 //     public void create(User user) {
